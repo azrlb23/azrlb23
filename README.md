@@ -1,18 +1,31 @@
 # mistymindedperson
 
-Mahasiswa Informatika yang suka membangun aplikasi web dari ujung ke ujung: antarmuka, layanan, sampai basis datanya.
+Mahasiswa Informatika yang suka membangun aplikasi web dari ujung ke ujung: merancang antarmuka, menulis layanan di sisi server, menata basis data, sampai menjalankannya di server sungguhan.
+
+## Yang saya kerjakan
+
+Fokus saya ada di aplikasi web berbasis data. Beberapa hal yang pernah saya bangun:
+
+- Layanan audit orisinalitas naskah yang memeriksa kemiripan kalimat demi kalimat dengan tiga lapis: pencocokan kata (leksikal), pencarian makna (semantik), dan pola gaya tulisan. Dilengkapi akun bertingkat, token berbayar, dan laporan PDF ber-QR. Bisa dilihat di [lexik.tech](https://lexik.tech).
+- Dasbor monitoring operasional dengan Vue dan Supabase, lengkap dengan konsol operator dan tampilan manajerial.
+- Platform pemesanan makanan dan profil restoran untuk UMKM.
+- Aplikasi kasir kafe dengan antarmuka Vue dan Laravel.
+- Perbandingan algoritma pencarian jalur A* dan Dijkstra untuk tugas akhir Intro to AI.
+- Tugas kuliah di bidang basis data, pengolahan citra digital, machine learning, dan struktur data.
 
 ## Teknologi
 
-Python, FastAPI, Java, TypeScript, Vue 3, PostgreSQL, Supabase, Laravel, Tailwind CSS.
+**Bahasa:** Python, Java, TypeScript, JavaScript, PHP, SQL
 
-## Proyek pilihan
+**Frontend:** Vue 3 (Composition API), Vite, Pinia, Vue Router, Tailwind CSS, Axios
 
-- [Lexik](https://lexik.tech) : layanan audit orisinalitas naskah kalimat demi kalimat (leksikal, semantik, dan pola tulisan) dengan Python, FastAPI, Vue 3, dan PostgreSQL pgvector. Repositori privat.
-- [FuelGuard](https://github.com/azrlb23/FuelGuard) : dasbor monitoring operasional berbasis Vue dan Supabase. [Demo](https://fuel-guard-six.vercel.app)
-- [YUMMIX.FNB](https://github.com/azrlb23/yummix-fnd) : platform pemesanan makanan dan profil restoran UMKM. [Demo](https://yummix-fnd.vercel.app)
-- [Cafe POS](https://github.com/azrlb23/cafe-pos) : aplikasi kasir kafe. [Demo](https://cafe-pos-wheat.vercel.app)
-- [A* vs Dijkstra](https://github.com/azrlb23/PKA-A-Star-vs-Djikstra) : perbandingan algoritma pencarian jalur untuk tugas akhir Intro to AI.
+**Backend:** FastAPI, SQLAlchemy, Alembic, Celery, Laravel
+
+**Basis data:** PostgreSQL (pgvector), Supabase, Redis
+
+**AI dan data:** sentence-transformers, Jupyter Notebook
+
+**Infrastruktur dan alat:** Docker, Caddy, Git dan GitHub, Vercel, Maven, Midtrans (pembayaran)
 
 ## Kontak
 
