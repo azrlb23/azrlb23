@@ -1,11 +1,18 @@
-# About Me:
-Sebagai seorang mahasiswa Ilmu Komputer, saya tidak hanya belajar, saya membangun. Saya telah meluncurkan beberapa proyek, termasuk website perusahaan, sambil menguasai ekosistem JavaScript dengan React dan Next.js. Sekarang, saya sedang meningkatkan kemampuan engineering saya dengan menambahkan Java ke dalam daftar keahlian, siap untuk membangun aplikasi full-stack yang lebih kompleks
+# mistymindedperson
 
+Mahasiswa Informatika yang suka membangun aplikasi web dari ujung ke ujung: antarmuka, layanan, sampai basis datanya.
 
-## Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/azrlb) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mochammad-azriel-albian-putra-1126721b0) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:azrielalbian23@gmail.com) 
+## Teknologi
 
-# GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=azrlb23&theme=synthwave&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=azrlb23&theme=synthwave&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=azrlb23&theme=synthwave&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+Python, FastAPI, Java, TypeScript, Vue 3, PostgreSQL, Supabase, Laravel, Tailwind CSS.
+
+## Proyek pilihan
+
+- [FuelGuard](https://github.com/azrlb23/FuelGuard) : dasbor monitoring operasional berbasis Vue dan Supabase. [Demo](https://fuel-guard-six.vercel.app)
+- [YUMMIX.FNB](https://github.com/azrlb23/yummix-fnd) : platform pemesanan makanan dan profil restoran UMKM. [Demo](https://yummix-fnd.vercel.app)
+- [Cafe POS](https://github.com/azrlb23/cafe-pos) : aplikasi kasir kafe. [Demo](https://cafe-pos-wheat.vercel.app)
+- [A* vs Dijkstra](https://github.com/azrlb23/PKA-A-Star-vs-Djikstra) : perbandingan algoritma pencarian jalur untuk tugas akhir Intro to AI.
+
+## Kontak
+
+[Instagram](https://instagram.com/azrlb)
