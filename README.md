@@ -34,7 +34,3 @@ Selain desain, saya mengerjakan aplikasi web berbasis data. Beberapa hal yang pe
 **AI dan data:** sentence-transformers, Jupyter Notebook
 
 **Infrastruktur dan alat:** Docker, Caddy, Git dan GitHub, Vercel, Maven, Midtrans (pembayaran)
-
-## Kontak
-
-[Instagram](https://instagram.com/azrlb)
